@@ -5,7 +5,8 @@ import { join } from "node:path";
 // then speaks for the dog. Setup (speaker answers the dog's question) +
 // reversal (the quote: the dog's demand, delivered by the speaker).
 // Countable absurdity: the 6 a.m. walk. Kicker is a quote, 8 words,
-// explains nothing. Shell copied from winners: three beats + quote ending.
+// explains nothing. Shell copied from winners: three beats + quote ending,
+// and the line reads as one breath out loud.
 const line =
   "My smart speaker answered a question I asked the dog, then added: 'He says the 6 a.m. walk is non-negotiable.'";
 
