@@ -1,12 +1,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One funny line: the smart speaker answers a question I asked the dog,
-// then speaks for the dog. Setup (speaker answers the dog's question) +
-// reversal (the quote: the dog's demand, delivered by the speaker).
-// Countable absurdity: the 6 a.m. walk. Kicker is a quote, 8 words,
-// explains nothing. Shell copied from winners: three beats + quote ending,
-// and the line reads as one breath out loud. Revised once for the comment.
+// One funny line, built as setup + reversal in a single sentence.
+// Setup: I ask the dog a question, but the smart speaker answers it.
+// Reversal: the speaker then quotes the dog back to me, and the quote is
+// a demand — the 6 a.m. walk is non-negotiable. The absurdity stays
+// countable (one walk, one fixed time), the kicker is a quote of 8 words,
+// and nothing after it explains the joke. Shell borrowed from past
+// winners: three short beats, then a quoted ending, paced to read as one
+// breath out loud — the dog gets the last word, not the speaker. Entry
+// text is 110 characters, inside the 1-200 gate.
 const line =
   "My smart speaker answered a question I asked the dog, then added: 'He says the 6 a.m. walk is non-negotiable.'";
 
